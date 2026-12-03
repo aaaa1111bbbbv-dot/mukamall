@@ -20,9 +20,9 @@
       "registeredAt": "2026-11-25 22:46",
       "lastSeen": "2026-12-03 13:33",
       "monitoring": false,
-      "active": false,
+      "active": true,
       "expiresAt": "2026-12-25",
-      "note": "To‘lov muddati tugagani sababli obunangiz to‘xtatildi."
+      "note": ""
     },
     {
       "id": "QR-0F7790F991",
